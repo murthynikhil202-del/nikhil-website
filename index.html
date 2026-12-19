@@ -1,0 +1,1801 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Let's Work with Nikhil Annappa Murthy — AI Video Ad Creator & Creative Content Specialist</title>
+  <meta name="description" content="Personal portfolio of Nikhil Annappa Murthy, an AI Video Ad Creator and Creative Content Specialist crafting engaging UGC ads, AI-powered video commercials, and product advertisements." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            serif: ['Playfair Display', 'Georgia', 'serif']
+          },
+          colors: {
+            obsidian: {
+              950: '#050507',
+              900: '#09090d',
+              850: '#0f0f15',
+              800: '#15151d',
+              700: '#1f1f2a'
+            },
+            champagne: {
+              300: '#d2f29b',
+              400: '#a9df5a',
+              500: '#84cc16',
+              600: '#629c14'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+    body {
+      background-color: #07070a;
+      color: #f4f4f6;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+    }
+    .ambient-glow {
+      background:
+        radial-gradient(circle at 18% 12%, rgba(132, 204, 22, 0.10), transparent 38%),
+        radial-gradient(circle at 82% 24%, rgba(163, 230, 53, 0.06), transparent 36%),
+        radial-gradient(circle at 50% 80%, rgba(132, 204, 22, 0.035), transparent 42%);
+    }
+    .glass-nav {
+      background: rgba(9, 9, 13, 0.78);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .luxury-card {
+      background: linear-gradient(180deg, rgba(22, 22, 30, 0.82) 0%, rgba(12, 12, 17, 0.92) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+    .luxury-card:hover {
+      border-color: rgba(132, 204, 22, 0.36);
+      transform: translateY(-4px);
+      box-shadow: 0 22px 48px -20px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(132, 204, 22, 0.10);
+    }
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #e7f9c4 0%, #a3dc52 52%, #6fb318 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .gold-btn {
+      background: linear-gradient(135deg, #b8e96b 0%, #84cc16 100%);
+      color: #080b06;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+    }
+    .gold-btn:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.05);
+      box-shadow: 0 14px 30px -10px rgba(132, 204, 22, 0.34);
+    }
+    .outline-btn {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #f4f4f6;
+      transition: border-color 0.25s ease, background 0.25s ease, transform 0.25s ease;
+    }
+    .outline-btn:hover {
+      border-color: rgba(132, 204, 22, 0.48);
+      background: rgba(132, 204, 22, 0.07);
+      transform: translateY(-1px);
+    }
+    .profile-crop {
+      object-fit: cover;
+      object-position: 60% 37%;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .grid-texture {
+      background-image: linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+      background-size: 56px 56px;
+    }
+    .calendar-day {
+      transition: all 0.18s ease;
+    }
+    .calendar-day:hover:not(:disabled) {
+      border-color: rgba(132, 204, 22, 0.55);
+      background: rgba(132, 204, 22, 0.10);
+    }
+    .calendar-day.selected {
+      background: linear-gradient(135deg, #b8e96b 0%, #84cc16 100%);
+      color: #080b06;
+      font-weight: 700;
+      border-color: transparent;
+    }
+    .modal-backdrop {
+      background: rgba(5, 5, 8, 0.82);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #09090d; }
+    ::-webkit-scrollbar-thumb { background: #262633; border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #84cc16; }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .float-slow { animation: floatSlow 5.5s ease-in-out infinite; }
+    .float-slower { animation: floatSlow 7s ease-in-out infinite 0.8s; }
+  </style>
+</head>
+<body class="antialiased selection:bg-champagne-500/30 selection:text-champagne-300">
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-[120] flex flex-col gap-2.5 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+  <!-- Navigation -->
+  <header class="fixed top-0 inset-x-0 z-50 glass-nav">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-18 py-3.5 flex items-center justify-between gap-4">
+      <a href="#home" class="flex items-center gap-3 group shrink-0">
+        <div class="w-9 h-9 rounded-full bg-champagne-500/15 border border-champagne-500/40 flex items-center justify-center text-champagne-400 font-serif font-bold text-sm group-hover:bg-champagne-500/25 transition">
+          <span id="nav-monogram">NM</span>
+        </div>
+        <span id="nav-brand" class="text-[11px] sm:text-xs font-semibold tracking-[0.22em] uppercase text-white/95 whitespace-nowrap">
+          LET'S WORK WITH NIKHIL
+        </span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm text-white/70">
+        <a href="#home" class="hover:text-white transition">Home</a>
+        <a href="#about" class="hover:text-white transition">About</a>
+        <a href="#services" class="hover:text-white transition">Services</a>
+        <a href="#contact" class="hover:text-white transition">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button id="btn-admin-nav" type="button" title="Owner Admin Settings" class="hidden sm:inline-flex items-center justify-center w-9 h-9 rounded-full border border-white/10 bg-white/[0.03] text-white/60 hover:text-champagne-400 hover:border-champagne-500/40 transition">
+          <i id="nav-admin-icon" data-lucide="lock" class="w-4 h-4"></i>
+        </button>
+        <a href="#booking" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full gold-btn text-xs font-semibold tracking-wide whitespace-nowrap">
+          Book a Meeting
+          <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-white/10 bg-white/[0.03] text-white/80">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-white/10 bg-obsidian-900/95 backdrop-blur-xl px-6 py-5 space-y-4">
+      <div class="flex flex-col gap-3 text-sm text-white/80">
+        <a href="#home" class="mobile-nav-link py-1 hover:text-champagne-400">Home</a>
+        <a href="#about" class="mobile-nav-link py-1 hover:text-champagne-400">About</a>
+        <a href="#services" class="mobile-nav-link py-1 hover:text-champagne-400">Services</a>
+        <a href="#contact" class="mobile-nav-link py-1 hover:text-champagne-400">Contact</a>
+      </div>
+      <div class="pt-3 border-t border-white/10 flex items-center gap-3">
+        <a href="#booking" class="mobile-nav-link flex-1 text-center px-4 py-2.5 rounded-full gold-btn text-xs font-semibold">Book a Meeting</a>
+        <button id="btn-admin-mobile" type="button" class="px-4 py-2.5 rounded-full outline-btn text-xs font-medium inline-flex items-center gap-1.5">
+          <i data-lucide="lock" class="w-3.5 h-3.5"></i> Admin
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Owner Active Bar (Hidden until authenticated) -->
+  <div id="admin-active-bar" class="hidden fixed bottom-5 left-5 z-[100] bg-obsidian-850/95 border border-champagne-500/40 backdrop-blur-md rounded-full px-4 py-2 shadow-2xl flex items-center gap-3">
+    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+    <span class="text-xs font-medium text-white/90">Owner Mode</span>
+    <button id="btn-open-admin-panel" type="button" class="text-xs font-semibold text-champagne-400 hover:underline">Manage Site</button>
+    <button id="btn-logout-quick" type="button" class="text-xs text-white/50 hover:text-white transition" title="Lock Admin">Sign Out</button>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="relative min-h-screen pt-28 pb-20 sm:pt-32 sm:pb-28 ambient-glow grid-texture overflow-hidden">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10">
+            <span id="hero-status-dot" class="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_10px_rgba(52,211,153,0.9)]"></span>
+            <span id="hero-availability" class="text-xs font-medium text-white/85 tracking-wide">Available for New Projects</span>
+          </div>
+
+          <p id="hero-eyebrow" class="text-xs sm:text-sm font-semibold tracking-[0.22em] uppercase text-champagne-400">
+            HEY, I'M NIKHIL ANNAPPA MURTHY.
+          </p>
+
+          <h1 id="hero-headline" class="font-serif text-4xl sm:text-5xl xl:text-6xl font-semibold leading-[1.08] tracking-tight text-white">
+            Let's Create Videos<br/>
+            <span class="gold-gradient-text italic">That Make Brands Stand Out.</span>
+          </h1>
+
+          <p id="hero-description" class="text-base sm:text-lg text-white/65 leading-relaxed max-w-xl">
+            I create engaging UGC ads, AI-powered video commercials and creative product advertisements that help brands bring their ideas to life.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3.5 pt-2">
+            <a href="#contact" class="px-6 py-3.5 rounded-full gold-btn text-sm font-semibold inline-flex items-center gap-2">
+              Let's Work Together
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+            <a href="#services" class="px-6 py-3.5 rounded-full outline-btn text-sm font-medium inline-flex items-center gap-2">
+              Explore Services
+            </a>
+          </div>
+
+          <div class="pt-6 border-t border-white/10 flex flex-wrap items-center gap-6 text-xs text-white/55">
+            <div class="flex items-center gap-2">
+              <i data-lucide="sparkles" class="w-4 h-4 text-champagne-400"></i>
+              <span>AI-Powered Production</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i data-lucide="video" class="w-4 h-4 text-champagne-400"></i>
+              <span>UGC & Product Ads</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i data-lucide="zap" class="w-4 h-4 text-champagne-400"></i>
+              <span>Fast Turnaround</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Showcase -->
+        <div class="lg:col-span-6 relative">
+          <div class="relative mx-auto max-w-lg lg:max-w-none">
+            <!-- Decorative glow ring -->
+            <div class="absolute -inset-4 bg-gradient-to-tr from-champagne-500/20 via-transparent to-champagne-400/10 rounded-[2rem] blur-2xl pointer-events-none"></div>
+
+            <!-- Main Profile Portrait Frame -->
+            <div class="relative rounded-[1.75rem] overflow-hidden border border-white/15 bg-obsidian-850 shadow-2xl aspect-[4/4.4] sm:aspect-[4/4]">
+              <img
+                id="hero-profile-img"
+                src="assets/profile.jpg"
+                alt="Nikhil Annappa Murthy — AI Video Ad Creator"
+                class="w-full h-full profile-crop"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950 via-obsidian-950/25 to-transparent"></div>
+
+              <!-- Studio Badge Top Right -->
+              <div class="absolute top-4 right-4 px-3 py-1.5 rounded-full bg-obsidian-950/75 backdrop-blur-md border border-white/15 text-[11px] font-medium text-white/90 inline-flex items-center gap-1.5">
+                <i data-lucide="film" class="w-3.5 h-3.5 text-champagne-400"></i>
+                Personal Studio
+              </div>
+
+              <!-- Bottom Profile Overlay -->
+              <div class="absolute bottom-5 left-5 right-5 flex items-end justify-between gap-4">
+                <div>
+                  <p id="hero-card-name" class="font-serif text-xl sm:text-2xl font-semibold text-white">Nikhil Annappa Murthy</p>
+                  <p id="hero-card-role" class="text-xs sm:text-sm text-champagne-300/90 mt-0.5">AI Video Ad Creator & Creative Content Specialist</p>
+                </div>
+                <a href="#services" class="shrink-0 w-10 h-10 rounded-full bg-champagne-500/20 border border-champagne-400/50 backdrop-blur-md flex items-center justify-center text-champagne-300 hover:bg-champagne-500 hover:text-obsidian-950 transition" title="Explore Services">
+                  <i data-lucide="play" class="w-4 h-4 fill-current"></i>
+                </a>
+              </div>
+            </div>
+
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT ME SECTION -->
+  <section id="about" class="py-20 sm:py-28 border-t border-white/5 bg-obsidian-900/50">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center reveal">
+        <div class="lg:col-span-5 relative">
+          <div class="relative rounded-3xl overflow-hidden border border-white/10 bg-obsidian-850 aspect-[4/4.6] shadow-2xl">
+            <img
+              id="about-profile-img"
+              src="assets/profile.jpg"
+              alt="About Nikhil Annappa Murthy"
+              class="w-full h-full profile-crop hover:scale-[1.03] transition duration-700"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950/80 via-transparent to-transparent"></div>
+            <div class="absolute bottom-5 left-5 right-5 p-4 rounded-2xl bg-obsidian-950/80 backdrop-blur-md border border-white/10">
+              <p class="text-[11px] uppercase tracking-[0.2em] text-champagne-400 font-semibold">Creative Studio</p>
+              <p id="about-overlay-name" class="text-sm font-medium text-white mt-0.5">Nikhil Annappa Murthy</p>
+            </div>
+          </div>
+          <!-- Decorative border accent -->
+          <div class="hidden sm:block -z-10 absolute -bottom-4 -right-4 w-32 h-32 border-r-2 border-b-2 border-champagne-500/35 rounded-br-3xl"></div>
+        </div>
+
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.22em] uppercase text-champagne-400">
+            <span class="w-8 h-[1px] bg-champagne-500/60"></span>
+            About Me
+          </div>
+
+          <h2 id="about-heading" class="font-serif text-3xl sm:text-5xl font-semibold text-white leading-tight">
+            Behind The Creativity.
+          </h2>
+
+          <p id="about-intro" class="text-lg sm:text-xl text-white/90 font-medium">
+            Hey, I'm Nikhil Annappa Murthy.
+          </p>
+
+          <p id="about-description-1" class="text-white/65 leading-relaxed text-base sm:text-lg">
+            I'm an AI Creative Video Ad Creator helping brands promote their products through AI-powered UGC ads, product commercials, and engaging visual content.
+          </p>
+
+          <p id="about-description-2" class="text-white/65 leading-relaxed text-base sm:text-lg">
+            I combine creativity, storytelling, and AI technology to create impactful advertising experiences.
+          </p>
+
+          <div class="pt-4 grid sm:grid-cols-2 gap-4">
+            <div class="p-5 rounded-2xl bg-white/[0.025] border border-white/10">
+              <i data-lucide="compass" class="w-5 h-5 text-champagne-400 mb-3"></i>
+              <p id="about-tagline-1" class="text-sm font-medium text-white">Turning Ideas Into Visual Experiences.</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-white/[0.025] border border-white/10">
+              <i data-lucide="award" class="w-5 h-5 text-champagne-400 mb-3"></i>
+              <p id="about-tagline-2" class="text-sm font-medium text-white">Creative Ads. Smarter Marketing. Better Brand Experiences.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services" class="py-20 sm:py-28 border-t border-white/5 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 relative z-10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 reveal">
+        <div class="space-y-3">
+          <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.22em] uppercase text-champagne-400">
+            <span class="w-8 h-[1px] bg-champagne-500/60"></span>
+            Services
+          </div>
+          <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-white">What I Create.</h2>
+          <p class="text-white/60 text-base sm:text-lg max-w-xl">Creative video solutions for modern brands.</p>
+        </div>
+        <a href="#contact" class="self-start md:self-auto px-5 py-2.5 rounded-full outline-btn text-xs sm:text-sm font-medium inline-flex items-center gap-2">
+          Discuss Your Project
+          <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+
+      <div id="services-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+        <!-- Dynamically rendered from SITE_CONFIG.services -->
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS SECTION -->
+  <section id="process" class="py-20 sm:py-28 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-2xl mx-auto space-y-3 mb-16 reveal">
+        <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.22em] uppercase text-champagne-400">
+          <span class="w-6 h-[1px] bg-champagne-500/60"></span>
+          Process
+          <span class="w-6 h-[1px] bg-champagne-500/60"></span>
+        </div>
+        <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-white">Simple Process. Creative Results.</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 reveal">
+        <div class="luxury-card rounded-3xl p-8 relative overflow-hidden">
+          <span class="font-serif text-5xl font-semibold text-champagne-400/25 block mb-6">01</span>
+          <h3 class="text-xl font-semibold text-white mb-3">Tell Me Your Idea</h3>
+          <p class="text-white/60 leading-relaxed text-sm sm:text-base">
+            Share your product, brand and video advertising requirements.
+          </p>
+        </div>
+
+        <div class="luxury-card rounded-3xl p-8 relative overflow-hidden">
+          <span class="font-serif text-5xl font-semibold text-champagne-400/25 block mb-6">02</span>
+          <h3 class="text-xl font-semibold text-white mb-3">Let's Connect</h3>
+          <p class="text-white/60 leading-relaxed text-sm sm:text-base">
+            We'll discuss your vision, creative direction and project requirements.
+          </p>
+        </div>
+
+        <div class="luxury-card rounded-3xl p-8 relative overflow-hidden">
+          <span class="font-serif text-5xl font-semibold text-champagne-400/25 block mb-6">03</span>
+          <h3 class="text-xl font-semibold text-white mb-3">Let's Create</h3>
+          <p class="text-white/60 leading-relaxed text-sm sm:text-base">
+            I'll turn your idea into engaging video advertising content.
+          </p>
+        </div>
+      </div>
+
+      <div class="text-center mt-12 reveal">
+        <a href="#contact" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full gold-btn text-sm font-semibold">
+          Start a Project
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ONE-ON-ONE APPOINTMENT BOOKING SECTION -->
+  <section id="booking" class="py-20 sm:py-28 border-t border-white/5 bg-obsidian-900/50">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-start reveal">
+        <!-- Left Info -->
+        <div class="lg:col-span-5 space-y-6 lg:sticky lg:top-28">
+          <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.22em] uppercase text-champagne-400">
+            <span class="w-8 h-[1px] bg-champagne-500/60"></span>
+            One-on-One Booking
+          </div>
+
+          <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-white leading-tight">
+            Let's Connect One-on-One.
+          </h2>
+
+          <p class="text-white/65 leading-relaxed text-base sm:text-lg">
+            Have a project in mind? Want to discuss your brand's video advertising requirements? Book a one-on-one meeting and let's explore how we can work together.
+          </p>
+
+          <div class="space-y-4 pt-3">
+            <div class="flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-xl bg-champagne-500/12 border border-champagne-500/25 flex items-center justify-center shrink-0 text-champagne-400">
+                <i data-lucide="clock" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <p class="text-sm font-medium text-white">30-minute one-on-one discovery session</p>
+                <p class="text-xs text-white/50 mt-0.5">Focused creative strategy & project scoping.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-xl bg-champagne-500/12 border border-champagne-500/25 flex items-center justify-center shrink-0 text-champagne-400">
+                <i data-lucide="calendar-check-2" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <p class="text-sm font-medium text-white">Synced with live Google Calendar availability</p>
+                <p class="text-xs text-white/50 mt-0.5">Configurable direct Google Calendar schedule link.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-xl bg-champagne-500/12 border border-champagne-500/25 flex items-center justify-center shrink-0 text-champagne-400">
+                <i data-lucide="video" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <p class="text-sm font-medium text-white">Automatic confirmation & video meeting link</p>
+                <p class="text-xs text-white/50 mt-0.5">Instant booking summary with Google Meet link.</p>
+              </div>
+            </div>
+          </div>
+
+          <a id="external-gcal-link" href="#" target="_blank" rel="noopener noreferrer" class="hidden inline-flex items-center gap-2 text-xs font-medium text-champagne-400 hover:underline pt-2">
+            Open live Google Calendar schedule
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+
+        <!-- Right Interactive Booking Card -->
+        <div class="lg:col-span-7 luxury-card rounded-3xl p-6 sm:p-8">
+          <div class="mb-6">
+            <h3 class="text-xl font-semibold text-white">Book Your Meeting</h3>
+            <p class="text-sm text-white/55 mt-1">Select a date and time, and share a few details.</p>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-6 mb-6">
+            <!-- Calendar -->
+            <div class="p-4 rounded-2xl bg-obsidian-950/70 border border-white/10">
+              <div class="flex items-center justify-between mb-4">
+                <button id="cal-prev" type="button" class="w-8 h-8 rounded-full border border-white/10 flex items-center justify-center text-white/70 hover:text-white hover:border-champagne-500/40 transition" aria-label="Previous Month">
+                  <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                </button>
+                <span id="cal-month-label" class="text-sm font-semibold text-white">December 2026</span>
+                <button id="cal-next" type="button" class="w-8 h-8 rounded-full border border-white/10 flex items-center justify-center text-white/70 hover:text-white hover:border-champagne-500/40 transition" aria-label="Next Month">
+                  <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                </button>
+              </div>
+              <div class="grid grid-cols-7 gap-1 text-center text-[11px] font-medium text-white/45 mb-2">
+                <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+              </div>
+              <div id="cal-days-grid" class="grid grid-cols-7 gap-1 text-center text-xs">
+                <!-- Dynamic calendar days -->
+              </div>
+            </div>
+
+            <!-- Time Slots -->
+            <div class="p-4 rounded-2xl bg-obsidian-950/70 border border-white/10 flex flex-col">
+              <p class="text-sm font-semibold text-white mb-1">Available Time Slots</p>
+              <p id="selected-date-readout" class="text-xs text-champagne-400 mb-3.5">Select a date</p>
+              <div id="time-slots-grid" class="grid grid-cols-2 gap-2 flex-1 content-start">
+                <!-- Dynamic time slots -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Booking Form -->
+          <form id="booking-form" class="space-y-4">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="book-name" class="block text-xs font-medium text-white/75 mb-1.5">Your Name *</label>
+                <input id="book-name" type="text" required placeholder="Your full name" class="w-full px-4 py-3 rounded-xl bg-obsidian-950/80 border border-white/10 text-sm text-white placeholder:text-white/30 focus:outline-none focus:border-champagne-500/60" />
+              </div>
+              <div>
+                <label for="book-email" class="block text-xs font-medium text-white/75 mb-1.5">Your Email *</label>
+                <input id="book-email" type="email" required placeholder="you@company.com" class="w-full px-4 py-3 rounded-xl bg-obsidian-950/80 border border-white/10 text-sm text-white placeholder:text-white/30 focus:outline-none focus:border-champagne-500/60" />
+              </div>
+            </div>
+            <div>
+              <label for="book-phone" class="block text-xs font-medium text-white/75 mb-1.5">Phone Number *</label>
+              <input id="book-phone" type="tel" required placeholder="+91 98XXXXXXXX" class="w-full px-4 py-3 rounded-xl bg-obsidian-950/80 border border-white/10 text-sm text-white placeholder:text-white/30 focus:outline-none focus:border-champagne-500/60" />
+            </div>
+            <div>
+              <label for="book-details" class="block text-xs font-medium text-white/75 mb-1.5">Project Details (Optional)</label>
+              <textarea id="book-details" rows="3" placeholder="Tell me briefly about your brand and video goals..." class="w-full px-4 py-3 rounded-xl bg-obsidian-950/80 border border-white/10 text-sm text-white placeholder:text-white/30 focus:outline-none focus:border-champagne-500/60 resize-none"></textarea>
+            </div>
+            <button type="submit" class="w-full py-3.5 rounded-full gold-btn text-sm font-semibold inline-flex items-center justify-center gap-2">
+              Confirm Booking & Get Google Meet Link
+              <i data-lucide="calendar-plus" class="w-4 h-4"></i>
+            </button>
+            <p class="text-[11px] text-white/45 text-center">Your information is safe and secure.</p>
+          </form>
+
+          <!-- Confirmation Card -->
+          <div id="booking-confirmation" class="hidden mt-6 p-5 rounded-2xl bg-emerald-500/10 border border-emerald-400/30 space-y-3">
+            <div class="flex items-center gap-2.5 text-emerald-300 font-semibold text-sm">
+              <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+              Booking Request Confirmed!
+            </div>
+            <p id="booking-conf-summary" class="text-sm text-white/80 leading-relaxed"></p>
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a id="booking-meet-link" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-emerald-400 text-obsidian-950 text-xs font-semibold inline-flex items-center gap-1.5">
+                <i data-lucide="video" class="w-3.5 h-3.5"></i>
+                Google Meet Room
+              </a>
+              <button id="booking-new-btn" type="button" class="px-4 py-2 rounded-full outline-btn text-xs font-medium">Book Another Slot</button>
+            </div>
+            <p class="text-[11px] text-white/50">Note: Live Google Calendar sync activates once you add your Google Calendar Appointment Schedule URL in Admin Settings.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="py-20 sm:py-28 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 reveal">
+        <!-- Left Direct Contact -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.22em] uppercase text-champagne-400">
+            <span class="w-8 h-[1px] bg-champagne-500/60"></span>
+            Contact
+          </div>
+
+          <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-white leading-tight">
+            Have a Project in Mind?
+          </h2>
+
+          <p class="text-white/65 leading-relaxed text-base sm:text-lg">
+            I'd love to hear about your brand, your ideas and what you're looking to create. Let's start a conversation.
+          </p>
+
+          <div class="space-y-3.5 pt-2">
+            <a id="contact-whatsapp-link" href="#contact" target="_blank" rel="noopener noreferrer" class="luxury-card rounded-2xl p-4 flex items-center gap-4 group">
+              <div class="w-11 h-11 rounded-xl bg-emerald-500/12 border border-emerald-400/25 flex items-center justify-center text-emerald-400 shrink-0">
+                <i data-lucide="message-circle" class="w-5 h-5"></i>
+              </div>
+              <div class="min-w-0 flex-1">
+                <p class="text-xs text-white/50">WhatsApp Direct</p>
+                <p id="contact-whatsapp-text" class="text-sm font-medium text-white truncate">+91 9137882764</p>
+              </div>
+              <i data-lucide="arrow-up-right" class="w-4 h-4 text-white/40 group-hover:text-champagne-400 transition"></i>
+            </a>
+
+            <a id="contact-email-link" href="#contact" class="luxury-card rounded-2xl p-4 flex items-center gap-4 group">
+              <div class="w-11 h-11 rounded-xl bg-champagne-500/12 border border-champagne-500/25 flex items-center justify-center text-champagne-400 shrink-0">
+                <i data-lucide="mail" class="w-5 h-5"></i>
+              </div>
+              <div class="min-w-0 flex-1">
+                <p class="text-xs text-white/50">Email</p>
+                <p id="contact-email-text" class="text-sm font-medium text-white truncate">murthynikhil202@gmail.com</p>
+              </div>
+              <i data-lucide="arrow-up-right" class="w-4 h-4 text-white/40 group-hover:text-champagne-400 transition"></i>
+            </a>
+
+            <a id="contact-instagram-link" href="#contact" target="_blank" rel="noopener noreferrer" class="luxury-card rounded-2xl p-4 flex items-center gap-4 group">
+              <div class="w-11 h-11 rounded-xl bg-pink-500/12 border border-pink-400/25 flex items-center justify-center text-pink-400 shrink-0">
+                <i data-lucide="instagram" class="w-5 h-5"></i>
+              </div>
+              <div class="min-w-0 flex-1">
+                <p class="text-xs text-white/50">Instagram</p>
+                <p id="contact-instagram-text" class="text-sm font-medium text-white truncate">instagram.com/thenikhilmurthy</p>
+              </div>
+              <i data-lucide="arrow-up-right" class="w-4 h-4 text-white/40 group-hover:text-champagne-400 transition"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Contact Form -->
+        <div class="lg:col-span-7 luxury-card rounded-3xl p-6 sm:p-8">
+          <form id="contact-form" class="space-y-4">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="inq-name" class="block text-xs font-medium text-white/75 mb-1.5">Full Name *</label>
+                <input id="inq-name" type="text" required placeholder="Your full name" class="w-full px-4 py-3 rounded-xl bg-obsidian-950/80 border border-white/10 text-sm text-white placeholder:text-white/30 focus:outline-none focus:border-champagne-500/60" />
+              </div>
+              <div>
+                <label for="inq-email" class="block text-xs font-medium text-white/75 mb-1.5">Email Address *</label>
+                <input id="inq-email" type="email" required placeholder="you@brand.com" class="w-full px-4 py-3 rounded-xl bg-obsidian-950/80 border border-white/10 text-sm text-white placeholder:text-white/30 focus:outline-none focus:border-champagne-500/60" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="inq-brand" class="block text-xs font-medium text-white/75 mb-1.5">Brand / Company Name</label>
+                <input id="inq-brand" type="text" placeholder="Your brand name" class="w-full px-4 py-3 rounded-xl bg-obsidian-950/80 border border-white/10 text-sm text-white placeholder:text-white/30 focus:outline-none focus:border-champagne-500/60" />
+              </div>
+              <div>
+                <label for="inq-service" class="block text-xs font-medium text-white/75 mb-1.5">Service Required *</label>
+                <select id="inq-service" required class="w-full px-4 py-3 rounded-xl bg-obsidian-950/80 border border-white/10 text-sm text-white focus:outline-none focus:border-champagne-500/60">
+                  <!-- Populated dynamically -->
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="inq-desc" class="block text-xs font-medium text-white/75 mb-1.5">Project Description *</label>
+              <textarea id="inq-desc" rows="4" required placeholder="Describe your product, campaign goal, deliverables, and timeline..." class="w-full px-4 py-3 rounded-xl bg-obsidian-950/80 border border-white/10 text-sm text-white placeholder:text-white/30 focus:outline-none focus:border-champagne-500/60 resize-none"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-3.5 rounded-full gold-btn text-sm font-semibold inline-flex items-center justify-center gap-2">
+              Send Inquiry
+              <i data-lucide="send" class="w-4 h-4"></i>
+            </button>
+
+            <p id="contact-personal-note" class="text-xs text-white/50 text-center pt-1">
+              Direct personal response from Nikhil Annappa Murthy.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRE-FOOTER CTA BANNER -->
+  <section class="py-20 border-t border-white/5 relative overflow-hidden">
+    <div class="absolute inset-0 ambient-glow opacity-70 pointer-events-none"></div>
+    <div class="max-w-4xl mx-auto px-5 sm:px-8 text-center relative z-10 space-y-6 reveal">
+      <p id="cta-eyebrow" class="text-xs font-semibold tracking-[0.26em] uppercase text-champagne-400">
+        LET'S WORK WITH NIKHIL
+      </p>
+      <h2 class="font-serif text-4xl sm:text-5xl md:text-6xl font-semibold text-white leading-tight">
+        Good Ideas Deserve <span class="gold-gradient-text italic">Great Videos.</span>
+      </h2>
+      <p class="text-white/65 text-base sm:text-lg max-w-xl mx-auto">
+        Let's connect and create something amazing for your brand.
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
+        <a id="cta-primary-btn" href="#contact" class="px-7 py-3.5 rounded-full gold-btn text-sm font-semibold inline-flex items-center gap-2">
+          Let's Work with Nikhil
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+        <a href="#booking" class="px-7 py-3.5 rounded-full outline-btn text-sm font-medium inline-flex items-center gap-2">
+          Book a One-on-One Meeting
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 bg-obsidian-950 py-14">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-8 pb-10 border-b border-white/10">
+        <div class="space-y-2">
+          <p id="footer-brand" class="text-sm font-semibold tracking-[0.22em] uppercase text-white">
+            Let's Work with Nikhil Annappa Murthy
+          </p>
+          <p id="footer-tagline" class="text-xs sm:text-sm text-white/50">
+            AI Video Ad Creator | Creative Video Production
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-6 text-sm text-white/65">
+          <a href="#home" class="hover:text-white transition">Home</a>
+          <a href="#about" class="hover:text-white transition">About</a>
+          <a href="#services" class="hover:text-white transition">Services</a>
+            <a href="#contact" class="hover:text-white transition">Contact</a>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <a id="footer-ig" href="#contact" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full border border-white/12 flex items-center justify-center text-white/65 hover:text-champagne-400 hover:border-champagne-500/40 transition" aria-label="Instagram">
+            <i data-lucide="instagram" class="w-4 h-4"></i>
+          </a>
+          <a id="footer-wa" href="#contact" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full border border-white/12 flex items-center justify-center text-white/65 hover:text-emerald-400 hover:border-emerald-400/40 transition" aria-label="WhatsApp">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+          </a>
+          <a id="footer-mail" href="#contact" class="w-9 h-9 rounded-full border border-white/12 flex items-center justify-center text-white/65 hover:text-champagne-400 hover:border-champagne-500/40 transition" aria-label="Email">
+            <i data-lucide="mail" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/45">
+        <p id="footer-copyright">© 2026 Let's Work with Nikhil Annappa Murthy. All Rights Reserved.</p>
+        <div class="flex items-center gap-5">
+          <span>Creative Video Ads. Smarter Storytelling. Better Brand Experiences.</span>
+          <button id="btn-admin-footer" type="button" class="text-white/40 hover:text-champagne-400 transition inline-flex items-center gap-1">
+            <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+            Admin
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- VIDEO PREVIEW MODAL -->
+  <div id="video-modal" class="hidden fixed inset-0 z-[90] modal-backdrop flex items-center justify-center p-4">
+    <div class="relative w-full max-w-4xl luxury-card rounded-3xl overflow-hidden shadow-2xl">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-white/10">
+        <div>
+          <span id="vm-category" class="text-[11px] uppercase tracking-[0.2em] text-champagne-400 font-semibold">Category</span>
+          <h3 id="vm-title" class="text-lg font-semibold text-white">Video Title</h3>
+        </div>
+        <button id="vm-close" type="button" class="w-9 h-9 rounded-full border border-white/15 flex items-center justify-center text-white/70 hover:text-white transition" aria-label="Close modal">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div id="vm-player-wrap" class="aspect-video bg-obsidian-950 relative flex items-center justify-center overflow-hidden">
+        <!-- Video or Thumbnail preview -->
+      </div>
+      <div class="px-6 py-4 flex flex-wrap items-center justify-between gap-4 bg-obsidian-900/90 border-t border-white/10">
+        <p class="text-xs text-white/55">Want a video like this for your brand?</p>
+        <div class="flex items-center gap-2.5">
+          <button id="vm-edit-btn" type="button" class="hidden px-4 py-2 rounded-full outline-btn text-xs font-medium inline-flex items-center gap-1.5">
+            <i data-lucide="pencil" class="w-3.5 h-3.5"></i> Edit Slot
+          </button>
+          <a id="vm-talk-btn" href="#contact" class="px-4 py-2 rounded-full gold-btn text-xs font-semibold inline-flex items-center gap-1.5">
+            Let's talk
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ADMIN LOGIN MODAL -->
+  <div id="auth-modal" class="hidden fixed inset-0 z-[105] modal-backdrop flex items-center justify-center p-4">
+    <div class="w-full max-w-md luxury-card rounded-3xl p-7 shadow-2xl">
+      <div class="flex items-center justify-between mb-5">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-champagne-500/15 border border-champagne-500/35 flex items-center justify-center text-champagne-400">
+            <i data-lucide="lock" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold text-white">Owner Authentication</h3>
+            <p class="text-xs text-white/55">Sign in to manage website content.</p>
+          </div>
+        </div>
+        <button id="auth-close" type="button" class="w-8 h-8 rounded-full border border-white/10 flex items-center justify-center text-white/60 hover:text-white">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <form id="auth-form" class="space-y-4">
+        <div>
+          <label for="auth-passcode" class="block text-xs font-medium text-white/75 mb-1.5">Admin Passcode</label>
+          <input id="auth-passcode" type="password" required placeholder="Enter passcode" class="w-full px-4 py-3 rounded-xl bg-obsidian-950/90 border border-white/10 text-sm text-white placeholder:text-white/30 focus:outline-none focus:border-champagne-500/60" />
+          <p class="text-[11px] text-white/45 mt-2">Default preview passcode: <code class="text-champagne-400 font-mono">admin123</code> (changeable inside settings).</p>
+        </div>
+        <p id="auth-error" class="hidden text-xs text-rose-400"></p>
+        <button type="submit" class="w-full py-3 rounded-full gold-btn text-sm font-semibold">Unlock Admin Dashboard</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- PORTFOLIO VIDEO EDITOR MODAL -->
+  <div id="video-editor-modal" class="hidden fixed inset-0 z-[110] modal-backdrop flex items-center justify-center p-4 overflow-y-auto">
+    <div class="w-full max-w-xl luxury-card rounded-3xl p-6 sm:p-7 shadow-2xl my-8">
+      <div class="flex items-center justify-between mb-5">
+        <h3 id="ve-modal-title" class="text-lg font-semibold text-white">Add / Replace Portfolio Video</h3>
+        <button id="ve-close" type="button" class="w-8 h-8 rounded-full border border-white/10 flex items-center justify-center text-white/60 hover:text-white">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <form id="video-editor-form" class="space-y-4">
+        <input id="ve-id" type="hidden" />
+        <div>
+          <label for="ve-title" class="block text-xs font-medium text-white/75 mb-1.5">Project Title *</label>
+          <input id="ve-title" type="text" required placeholder="e.g. Luxury Perfume Ad" class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950/80 border border-white/10 text-sm text-white focus:outline-none focus:border-champagne-500/60" />
+        </div>
+        <div>
+          <label for="ve-category" class="block text-xs font-medium text-white/75 mb-1.5">Category *</label>
+          <select id="ve-category" required class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950/80 border border-white/10 text-sm text-white focus:outline-none focus:border-champagne-500/60">
+            <option value="UGC Ads">UGC Ads</option>
+            <option value="AI Video Ads">AI Video Ads</option>
+            <option value="Product Commercials">Product Commercials</option>
+            <option value="AI Influencer Videos">AI Influencer Videos</option>
+          </select>
+        </div>
+        <div>
+          <label for="ve-video-url" class="block text-xs font-medium text-white/75 mb-1.5">Video URL (MP4, YouTube, or Vimeo)</label>
+          <input id="ve-video-url" type="url" placeholder="https://..." class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950/80 border border-white/10 text-sm text-white focus:outline-none focus:border-champagne-500/60" />
+        </div>
+        <div>
+          <label for="ve-video-file" class="block text-xs font-medium text-white/75 mb-1.5">Or Upload MP4 File (plays immediately)</label>
+          <input id="ve-video-file" type="file" accept="video/mp4,video/webm,video/quicktime" class="w-full text-xs text-white/65 file:mr-3 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-white/10 file:text-white hover:file:bg-champagne-500/20" />
+        </div>
+        <div>
+          <label for="ve-thumb-url" class="block text-xs font-medium text-white/75 mb-1.5">Custom Thumbnail URL (optional)</label>
+          <input id="ve-thumb-url" type="text" placeholder="https://... or data URL" class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950/80 border border-white/10 text-sm text-white focus:outline-none focus:border-champagne-500/60" />
+        </div>
+        <div>
+          <label for="ve-thumb-file" class="block text-xs font-medium text-white/75 mb-1.5">Or Upload Custom Thumbnail Image</label>
+          <input id="ve-thumb-file" type="file" accept="image/*" class="w-full text-xs text-white/65 file:mr-3 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-white/10 file:text-white hover:file:bg-champagne-500/20" />
+        </div>
+        <div class="pt-2 flex items-center justify-between gap-3">
+          <button id="ve-delete-btn" type="button" class="hidden px-4 py-2.5 rounded-full border border-rose-500/40 text-rose-400 text-xs font-semibold hover:bg-rose-500/10 transition">
+            Remove Item
+          </button>
+          <div class="flex items-center gap-2.5 ml-auto">
+            <button id="ve-cancel-btn" type="button" class="px-4 py-2.5 rounded-full outline-btn text-xs font-medium">Cancel</button>
+            <button type="submit" class="px-5 py-2.5 rounded-full gold-btn text-xs font-semibold">Save Video</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ADMIN / SITE CONFIGURATION DASHBOARD MODAL -->
+  <div id="admin-modal" class="hidden fixed inset-0 z-[108] modal-backdrop flex items-center justify-center p-3 sm:p-6">
+    <div class="w-full max-w-4xl max-h-[90vh] flex flex-col luxury-card rounded-3xl overflow-hidden shadow-2xl">
+      <!-- Modal Header -->
+      <div class="px-6 py-4 border-b border-white/10 flex items-center justify-between gap-4 bg-obsidian-900">
+        <div>
+          <h3 class="text-lg font-semibold text-white">Site Configuration & Admin Dashboard</h3>
+          <p class="text-xs text-white/50">All changes immediately update the live website.</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="btn-copy-config" type="button" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full outline-btn text-xs font-medium">
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+            Copy SITE_CONFIG
+          </button>
+          <button id="admin-close" type="button" class="w-9 h-9 rounded-full border border-white/15 flex items-center justify-center text-white/70 hover:text-white">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Tabs -->
+      <div class="px-6 py-3 border-b border-white/10 bg-obsidian-950/60 flex items-center gap-2 overflow-x-auto text-xs">
+        <button data-tab="brand" class="admin-tab px-4 py-2 rounded-full font-medium whitespace-nowrap bg-champagne-500/20 text-champagne-300 border border-champagne-500/35">Brand & Profile</button>
+        <button data-tab="services" class="admin-tab px-4 py-2 rounded-full font-medium whitespace-nowrap text-white/65 hover:text-white border border-transparent">Services</button>
+        <button data-tab="portfolio" class="admin-tab px-4 py-2 rounded-full font-medium whitespace-nowrap text-white/65 hover:text-white border border-transparent">Portfolio</button>
+        <button data-tab="contact" class="admin-tab px-4 py-2 rounded-full font-medium whitespace-nowrap text-white/65 hover:text-white border border-transparent">Contact & Calendar</button>
+        <button data-tab="submissions" class="admin-tab px-4 py-2 rounded-full font-medium whitespace-nowrap text-white/65 hover:text-white border border-transparent">Bookings & Inquiries</button>
+        <button data-tab="security" class="admin-tab px-4 py-2 rounded-full font-medium whitespace-nowrap text-white/65 hover:text-white border border-transparent">Security</button>
+      </div>
+
+      <!-- Tab Body -->
+      <div class="p-6 overflow-y-auto flex-1 space-y-6">
+        <!-- Brand & Profile Tab -->
+        <div id="tab-brand" class="admin-panel space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-medium text-white/70 mb-1.5">Website Brand Name</label>
+              <input id="cfg-brand-name" type="text" class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950 border border-white/10 text-sm text-white" />
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-white/70 mb-1.5">Personal Full Name</label>
+              <input id="cfg-full-name" type="text" class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950 border border-white/10 text-sm text-white" />
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-medium text-white/70 mb-1.5">Professional Role / Title</label>
+              <input id="cfg-role" type="text" class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950 border border-white/10 text-sm text-white" />
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-white/70 mb-1.5">Availability Status Text</label>
+              <input id="cfg-availability" type="text" class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950 border border-white/10 text-sm text-white" />
+            </div>
+          </div>
+          <div class="flex items-center gap-3 p-3 rounded-xl bg-obsidian-950/60 border border-white/10">
+            <input id="cfg-available-toggle" type="checkbox" class="w-4 h-4 accent-lime-400" />
+            <label for="cfg-available-toggle" class="text-xs text-white/80">Show active green availability indicator in Hero</label>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-white/70 mb-1.5">Hero Short Description</label>
+            <textarea id="cfg-hero-desc" rows="2" class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950 border border-white/10 text-sm text-white resize-none"></textarea>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-white/70 mb-1.5">About Me Description</label>
+            <textarea id="cfg-about-desc" rows="3" class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950 border border-white/10 text-sm text-white resize-none"></textarea>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-white/70 mb-1.5">Replace Profile Photo</label>
+            <input id="cfg-photo-file" type="file" accept="image/*" class="w-full text-xs text-white/65 file:mr-3 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-white/10 file:text-white hover:file:bg-champagne-500/20" />
+          </div>
+        </div>
+
+        <!-- Services Tab -->
+        <div id="tab-services" class="admin-panel hidden space-y-4">
+          <div id="admin-services-list" class="space-y-3"></div>
+          <button id="btn-add-service" type="button" class="px-4 py-2.5 rounded-full outline-btn text-xs font-medium inline-flex items-center gap-1.5">
+            <i data-lucide="plus" class="w-3.5 h-3.5"></i> Add Service
+          </button>
+        </div>
+
+        <!-- Portfolio Tab -->
+        <div id="tab-portfolio" class="admin-panel hidden space-y-4">
+          <div class="flex items-center justify-between">
+            <p class="text-xs text-white/60">Manage portfolio projects, MP4 uploads, and thumbnails.</p>
+            <button id="btn-admin-add-video" type="button" class="px-4 py-2 rounded-full gold-btn text-xs font-semibold inline-flex items-center gap-1.5">
+              <i data-lucide="plus" class="w-3.5 h-3.5"></i> Add Video
+            </button>
+          </div>
+          <div id="admin-portfolio-list" class="grid sm:grid-cols-2 gap-3"></div>
+        </div>
+
+        <!-- Contact & Calendar Tab -->
+        <div id="tab-contact" class="admin-panel hidden space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-medium text-white/70 mb-1.5">WhatsApp Number (with country code, e.g. 9198XXXXXXXX)</label>
+              <input id="cfg-whatsapp" type="text" placeholder="9198XXXXXXXX" class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950 border border-white/10 text-sm text-white" />
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-white/70 mb-1.5">Professional Email Address</label>
+              <input id="cfg-email" type="email" class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950 border border-white/10 text-sm text-white" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-white/70 mb-1.5">Instagram Profile URL</label>
+            <input id="cfg-instagram" type="url" class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950 border border-white/10 text-sm text-white" />
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-white/70 mb-1.5">Google Calendar Appointment Schedule URL</label>
+            <input id="cfg-gcal" type="url" placeholder="https://calendar.google.com/calendar/appointments/schedules/..." class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950 border border-white/10 text-sm text-white" />
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-white/70 mb-1.5">Optional Email Form Endpoint (e.g. Formspree / Web3Forms URL)</label>
+            <input id="cfg-endpoint" type="url" placeholder="https://formspree.io/f/..." class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950 border border-white/10 text-sm text-white" />
+          </div>
+        </div>
+
+        <!-- Submissions Tab -->
+        <div id="tab-submissions" class="admin-panel hidden space-y-6">
+          <div>
+            <h4 class="text-sm font-semibold text-white mb-2.5">One-on-One Bookings</h4>
+            <div id="admin-bookings-list" class="space-y-2.5 text-xs"></div>
+          </div>
+          <div>
+            <h4 class="text-sm font-semibold text-white mb-2.5">Contact Inquiries</h4>
+            <div id="admin-inquiries-list" class="space-y-2.5 text-xs"></div>
+          </div>
+        </div>
+
+        <!-- Security Tab -->
+        <div id="tab-security" class="admin-panel hidden space-y-4">
+          <div class="max-w-sm space-y-3">
+            <label class="block text-xs font-medium text-white/70">Change Admin Passcode</label>
+            <input id="cfg-new-passcode" type="password" placeholder="Enter new passcode (min 4 chars)" class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950 border border-white/10 text-sm text-white" />
+            <button id="btn-save-passcode" type="button" class="px-5 py-2.5 rounded-full outline-btn text-xs font-semibold">Update Passcode</button>
+          </div>
+          <div class="pt-4 border-t border-white/10 flex flex-wrap gap-3">
+            <button id="btn-reset-defaults" type="button" class="px-4 py-2 rounded-full border border-rose-500/35 text-rose-400 text-xs font-medium hover:bg-rose-500/10">Reset Demo Data</button>
+            <button id="btn-admin-logout" type="button" class="px-4 py-2 rounded-full outline-btn text-xs font-medium">Sign Out & Lock</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Save Bar -->
+      <div class="px-6 py-4 border-t border-white/10 bg-obsidian-900 flex items-center justify-end gap-3">
+        <button id="admin-cancel" type="button" class="px-5 py-2.5 rounded-full outline-btn text-xs font-medium">Close</button>
+        <button id="admin-apply" type="button" class="px-6 py-2.5 rounded-full gold-btn text-xs font-semibold">Apply Changes</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'nikhil_portfolio_config_v3';
+    const SUBMISSIONS_KEY = 'nikhil_portfolio_submissions_v1';
+    const PASSCODE_KEY = 'nikhil_portfolio_passcode_v1';
+
+    const DEFAULT_PROFILE_IMG = "assets/profile.jpg";
+
+    const DEFAULT_CONFIG = {
+      brandName: "LET'S WORK WITH NIKHIL",
+      fullName: "Nikhil Annappa Murthy",
+      monogram: "NM",
+      role: "AI Video Ad Creator & Creative Content Specialist",
+      availabilityText: "Available for New Projects",
+      isAvailable: true,
+      heroDescription: "I create engaging UGC ads, AI-powered video commercials and creative product advertisements that help brands bring their ideas to life.",
+      aboutDescription: "I'm an AI Creative Video Ad Creator helping brands promote their products through AI-powered UGC ads, product commercials, and engaging visual content.",
+      profilePhoto: DEFAULT_PROFILE_IMG,
+      whatsapp: "919137882764",
+      email: "murthynikhil202@gmail.com",
+      instagram: "https://www.instagram.com/thenikhilmurthy?stkn=MWRvZ3ZoazN5NGw0ZA==",
+      googleCalendarUrl: "",
+      formEndpoint: "",
+      services: [
+        {
+          id: "svc-1",
+          title: "UGC Video Ads",
+          description: "Authentic creator-style advertisements designed for social media and digital campaigns.",
+          icon: "clapperboard"
+        },
+        {
+          id: "svc-2",
+          title: "AI UGC Ads",
+          description: "AI-powered UGC-style videos for product promotions and brand storytelling.",
+          icon: "sparkles"
+        },
+        {
+          id: "svc-3",
+          title: "AI Video Commercials",
+          description: "Creative promotional videos produced using modern AI video technologies.",
+          icon: "film"
+        },
+        {
+          id: "svc-4",
+          title: "Product Video Ads",
+          description: "Product-focused advertisements highlighting product features, benefits and unique selling points.",
+          icon: "package"
+        },
+        {
+          id: "svc-5",
+          title: "Social Media Video Ads",
+          description: "Engaging short-form video content for Instagram Reels, YouTube Shorts and other digital platforms.",
+          icon: "smartphone"
+        }
+      ],
+      portfolio: [
+        {
+          id: "vid-1",
+          title: "Product Video Ad — Sample Slot 01",
+          category: "Product Commercials",
+          videoUrl: "",
+          thumbnail: "",
+          icon: "package"
+        },
+        {
+          id: "vid-2",
+          title: "AI Video Commercial — Sample Slot 02",
+          category: "AI Video Ads",
+          videoUrl: "",
+          thumbnail: "",
+          icon: "film"
+        },
+        {
+          id: "vid-3",
+          title: "UGC Video Ad — Sample Slot 03",
+          category: "UGC Ads",
+          videoUrl: "",
+          thumbnail: "",
+          icon: "clapperboard"
+        },
+        {
+          id: "vid-4",
+          title: "AI Influencer Video — Sample Slot 04",
+          category: "AI Influencer Videos",
+          videoUrl: "",
+          thumbnail: "",
+          icon: "sparkles"
+        }
+      ]
+    };
+
+    const TIME_SLOTS = [
+      "09:00 AM", "09:30 AM", "10:00 AM", "10:30 AM", "11:00 AM",
+      "11:30 AM", "02:00 PM", "02:30 PM", "03:00 PM", "03:30 PM"
+    ];
+    const PORTFOLIO_CATEGORIES = ["All Work", "UGC Ads", "AI Video Ads", "Product Commercials", "AI Influencer Videos"];
+
+    let state = loadState();
+    let submissions = loadSubmissions();
+    let isAuthenticated = false;
+    let activeFilter = "All Work";
+    let calYear = 2026;
+    let calMonth = 11; // December (0-indexed)
+    let selectedDate = new Date(2026, 11, 21);
+    let selectedSlot = "10:00 AM";
+    let pendingAuthCallback = null;
+    let objectUrlCache = {};
+    let currentVideoIdInModal = null;
+
+    function safeGetStorage(key) {
+      try { return localStorage.getItem(key); } catch (e) { return null; }
+    }
+    function safeSetStorage(key, val) {
+      try { localStorage.setItem(key, val); } catch (e) {}
+    }
+    function loadState() {
+      const raw = safeGetStorage(STORAGE_KEY);
+      if (raw) {
+        try { return Object.assign({}, structuredClone(DEFAULT_CONFIG), JSON.parse(raw)); } catch (e) {}
+      }
+      return structuredClone(DEFAULT_CONFIG);
+    }
+    function saveState() {
+      safeSetStorage(STORAGE_KEY, JSON.stringify(state));
+    }
+    function loadSubmissions() {
+      const raw = safeGetStorage(SUBMISSIONS_KEY);
+      if (raw) {
+        try { return JSON.parse(raw); } catch (e) {}
+      }
+      return { bookings: [], inquiries: [] };
+    }
+    function saveSubmissions() {
+      safeSetStorage(SUBMISSIONS_KEY, JSON.stringify(submissions));
+    }
+    function getPasscode() {
+      return safeGetStorage(PASSCODE_KEY) || "admin123";
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? "").replace(/[&<>"']/g, s => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[s]));
+    }
+
+    function showToast(msg, type = "info") {
+      const c = document.getElementById("toast-container");
+      const el = document.createElement("div");
+      const colors = type === "success"
+        ? "border-emerald-400/40 bg-obsidian-850/95 text-emerald-200"
+        : type === "error"
+          ? "border-rose-400/40 bg-obsidian-850/95 text-rose-200"
+          : "border-champagne-500/40 bg-obsidian-850/95 text-white";
+      el.className = `pointer-events-auto px-4 py-3 rounded-2xl border backdrop-blur-md shadow-2xl text-xs font-medium flex items-center gap-2.5 transition-all duration-300 ${colors}`;
+      el.innerHTML = `<span class="w-2 h-2 rounded-full ${type === 'success' ? 'bg-emerald-400' : type === 'error' ? 'bg-rose-400' : 'bg-champagne-400'}"></span><span>${escapeHtml(msg)}</span>`;
+      c.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = "0";
+        el.style.transform = "translateY(8px)";
+        setTimeout(() => el.remove(), 300);
+      }, 3400);
+    }
+
+    function refreshIcons() {
+      if (window.lucide && typeof window.lucide.createIcons === "function") {
+        window.lucide.createIcons();
+      }
+    }
+
+    function renderAll() {
+      const firstName = state.fullName.trim().split(/\s+/)[0] || "Nikhil";
+      const initials = state.fullName.trim().split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join("") || "NM";
+
+      document.title = `Let's Work with ${state.fullName} — ${state.role}`;
+      document.getElementById("nav-monogram").textContent = initials;
+      document.getElementById("nav-brand").textContent = state.brandName;
+      document.getElementById("hero-eyebrow").textContent = `HEY, I'M ${state.fullName.toUpperCase()}.`;
+      document.getElementById("hero-description").textContent = state.heroDescription;
+      document.getElementById("hero-availability").textContent = state.availabilityText;
+      const dot = document.getElementById("hero-status-dot");
+      dot.className = state.isAvailable
+        ? "w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_10px_rgba(52,211,153,0.9)]"
+        : "w-2 h-2 rounded-full bg-amber-400";
+
+      document.getElementById("hero-profile-img").src = state.profilePhoto;
+      document.getElementById("about-profile-img").src = state.profilePhoto;
+      document.getElementById("hero-card-name").textContent = state.fullName;
+      document.getElementById("hero-card-role").textContent = state.role;
+      document.getElementById("about-overlay-name").textContent = state.fullName;
+      document.getElementById("about-intro").textContent = `Hey, I'm ${state.fullName}.`;
+      document.getElementById("about-description-1").textContent = state.aboutDescription;
+      document.getElementById("contact-personal-note").textContent = `Direct personal response from ${state.fullName}.`;
+      document.getElementById("cta-eyebrow").textContent = state.brandName;
+      document.getElementById("cta-primary-btn").innerHTML = `Let's Work with ${escapeHtml(firstName)} <i data-lucide="arrow-right" class="w-4 h-4"></i>`;
+      document.getElementById("footer-brand").textContent = `Let's Work with ${state.fullName}`;
+      document.getElementById("footer-tagline").textContent = `${state.role.split('&')[0].trim()} | Creative Video Production`;
+      document.getElementById("footer-copyright").textContent = `© 2026 Let's Work with ${state.fullName}. All Rights Reserved.`;
+
+      // Contact links
+      const waClean = (state.whatsapp || "").replace(/\D/g, "");
+      const waHref = waClean ? `https://wa.me/${waClean}` : "#contact";
+      const waText = waClean ? (waClean.length === 12 && waClean.startsWith("91") ? `+91 ${waClean.slice(2)}` : `+${waClean}`) : "Add WhatsApp number in Admin";
+      document.getElementById("contact-whatsapp-link").href = waHref;
+      document.getElementById("contact-whatsapp-text").textContent = waText;
+      document.getElementById("footer-wa").href = waHref;
+
+      const mailHref = state.email ? `mailto:${state.email}` : "#contact";
+      document.getElementById("contact-email-link").href = mailHref;
+      document.getElementById("contact-email-text").textContent = state.email || "Add email in Admin";
+      document.getElementById("footer-mail").href = mailHref;
+
+      const igHref = state.instagram || "#contact";
+      const igDisplay = (state.instagram || "").replace(/^https?:\/\/(www\.)?/, "").split("?")[0].replace(/\/$/, "") || "Add Instagram URL in Admin";
+      document.getElementById("contact-instagram-link").href = igHref;
+      document.getElementById("contact-instagram-text").textContent = igDisplay;
+      document.getElementById("footer-ig").href = igHref;
+
+      const gcalLink = document.getElementById("external-gcal-link");
+      if (state.googleCalendarUrl) {
+        gcalLink.href = state.googleCalendarUrl;
+        gcalLink.classList.remove("hidden");
+      } else {
+        gcalLink.classList.add("hidden");
+      }
+
+      // Admin UI state
+      document.getElementById("admin-active-bar").classList.toggle("hidden", !isAuthenticated);
+      document.getElementById("nav-admin-icon").setAttribute("data-lucide", isAuthenticated ? "unlock" : "lock");
+
+      renderServices();
+      renderCalendar();
+      renderTimeSlots();
+      renderServiceDropdown();
+      refreshIcons();
+    }
+
+    function renderServices() {
+      const grid = document.getElementById("services-grid");
+      grid.innerHTML = state.services.map((svc, idx) => `
+        <div class="luxury-card rounded-3xl p-7 flex flex-col justify-between group">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-champagne-500/12 border border-champagne-500/30 flex items-center justify-center text-champagne-400 mb-6 group-hover:bg-champagne-500 group-hover:text-obsidian-950 transition">
+              <i data-lucide="${escapeHtml(svc.icon || 'sparkles')}" class="w-5 h-5"></i>
+            </div>
+            <p class="text-[11px] font-mono text-white/35 mb-2">0${idx + 1}</p>
+            <h3 class="text-xl font-semibold text-white mb-2.5">${escapeHtml(svc.title)}</h3>
+            <p class="text-sm text-white/60 leading-relaxed">${escapeHtml(svc.description)}</p>
+          </div>
+          <button type="button" data-inquire-service="${escapeHtml(svc.title)}" class="mt-7 inline-flex items-center gap-2 text-xs font-semibold text-champagne-400 hover:text-champagne-300 transition w-fit">
+            Inquire about this
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+      `).join("");
+
+      grid.querySelectorAll("[data-inquire-service]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const svcTitle = btn.dataset.inquireService;
+          const select = document.getElementById("inq-service");
+          for (const opt of select.options) {
+            if (opt.value === svcTitle) { select.value = svcTitle; break; }
+          }
+          document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+          showToast(`Selected "${svcTitle}" in inquiry form`, "info");
+        });
+      });
+    }
+
+    function renderServiceDropdown() {
+      const sel = document.getElementById("inq-service");
+      const current = sel.value;
+      const options = state.services.map(s => s.title).concat(["Multiple / Custom Project"]);
+      sel.innerHTML = `<option value="">Select a service</option>` + options.map(o => `<option value="${escapeHtml(o)}">${escapeHtml(o)}</option>`).join("");
+      if (options.includes(current)) sel.value = current;
+    }
+
+    function getEmbedUrl(url) {
+      if (!url) return null;
+      const yt = url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([a-zA-Z0-9_-]{6,})/);
+      if (yt) return { type: 'iframe', src: `https://www.youtube.com/embed/${yt[1]}?autoplay=1` };
+      const vm = url.match(/vimeo\.com\/(\d+)/);
+      if (vm) return { type: 'iframe', src: `https://player.vimeo.com/video/${vm[1]}?autoplay=1` };
+      return { type: 'video', src: url };
+    }
+
+    function openVideoModal(id) {
+      const item = state.portfolio.find(p => p.id === id);
+      if (!item) return;
+      currentVideoIdInModal = id;
+      document.getElementById("vm-category").textContent = item.category;
+      document.getElementById("vm-title").textContent = item.title;
+      document.getElementById("vm-edit-btn").classList.toggle("hidden", !isAuthenticated);
+
+      const wrap = document.getElementById("vm-player-wrap");
+      const localObj = objectUrlCache[id];
+      const videoSource = localObj || item.videoUrl;
+      if (videoSource) {
+        const parsed = getEmbedUrl(videoSource);
+        if (parsed.type === 'iframe') {
+          wrap.innerHTML = `<iframe src="${escapeHtml(parsed.src)}" class="w-full h-full border-0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
+        } else {
+          wrap.innerHTML = `<video src="${escapeHtml(parsed.src)}" controls autoplay playsinline class="w-full h-full object-contain bg-black"></video>`;
+        }
+      } else {
+        wrap.innerHTML = `
+          ${item.thumbnail ? `<img src="${escapeHtml(item.thumbnail)}" alt="${escapeHtml(item.title)}" class="w-full h-full object-cover opacity-45" />` : `<div class="absolute inset-0 bg-gradient-to-br from-champagne-500/[0.06] via-obsidian-900 to-obsidian-950"></div>`}
+          <div class="relative z-10 flex flex-col items-center justify-center p-6 text-center space-y-3">
+            <div class="w-16 h-16 rounded-2xl bg-champagne-500/15 border border-champagne-400/40 flex items-center justify-center text-champagne-400">
+              <i data-lucide="${escapeHtml(item.icon || 'film')}" class="w-7 h-7"></i>
+            </div>
+            <p class="text-sm font-semibold text-white">Placeholder Slot</p>
+            <p class="text-xs text-white/60 max-w-sm">Sign in to Owner Admin to attach an MP4 file, YouTube link, or Vimeo URL to this slot anytime.</p>
+          </div>
+        `;
+      }
+      document.getElementById("video-modal").classList.remove("hidden");
+      refreshIcons();
+    }
+
+    function closeVideoModal() {
+      document.getElementById("video-modal").classList.add("hidden");
+      document.getElementById("vm-player-wrap").innerHTML = "";
+    }
+
+    // Calendar Logic
+    function renderCalendar() {
+      const monthNames = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+      document.getElementById("cal-month-label").textContent = `${monthNames[calMonth]} ${calYear}`;
+      const grid = document.getElementById("cal-days-grid");
+      const firstDay = new Date(calYear, calMonth, 1).getDay();
+      const daysInMonth = new Date(calYear, calMonth + 1, 0).getDate();
+      const today = new Date(2026, 11, 19);
+
+      let html = "";
+      for (let i = 0; i < firstDay; i++) {
+        html += `<span class="py-2 text-white/15"></span>`;
+      }
+      for (let d = 1; d <= daysInMonth; d++) {
+        const dt = new Date(calYear, calMonth, d);
+        const isPast = dt < today;
+        const isSelected = selectedDate &&
+          dt.getFullYear() === selectedDate.getFullYear() &&
+          dt.getMonth() === selectedDate.getMonth() &&
+          dt.getDate() === selectedDate.getDate();
+        html += `<button type="button" data-day="${d}" ${isPast ? 'disabled' : ''} class="calendar-day h-9 rounded-lg border border-transparent ${isSelected ? 'selected' : isPast ? 'text-white/20 cursor-not-allowed' : 'text-white/85'}">${d}</button>`;
+      }
+      grid.innerHTML = html;
+      grid.querySelectorAll("[data-day]:not(:disabled)").forEach(btn => {
+        btn.addEventListener("click", () => {
+          selectedDate = new Date(calYear, calMonth, Number(btn.dataset.day));
+          renderCalendar();
+          renderTimeSlots();
+        });
+      });
+
+      const opts = { weekday: 'short', month: 'long', day: 'numeric', year: 'numeric' };
+      document.getElementById("selected-date-readout").textContent = selectedDate
+        ? selectedDate.toLocaleDateString('en-US', opts)
+        : "Select a date";
+    }
+
+    function renderTimeSlots() {
+      const wrap = document.getElementById("time-slots-grid");
+      wrap.innerHTML = TIME_SLOTS.map(slot => {
+        const active = slot === selectedSlot;
+        return `<button type="button" data-slot="${slot}" class="py-2 px-2 rounded-lg text-[11px] font-medium border transition ${active ? 'bg-champagne-500 text-obsidian-950 border-champagne-500 font-semibold' : 'bg-white/[0.03] text-white/75 border-white/10 hover:border-champagne-500/45'}">${slot}</button>`;
+      }).join("");
+      wrap.querySelectorAll("[data-slot]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          selectedSlot = btn.dataset.slot;
+          renderTimeSlots();
+        });
+      });
+    }
+
+    // Auth Flow
+    function requireAuth(callback) {
+      if (isAuthenticated) {
+        callback();
+        return;
+      }
+      pendingAuthCallback = callback;
+      document.getElementById("auth-passcode").value = "";
+      document.getElementById("auth-error").classList.add("hidden");
+      document.getElementById("auth-modal").classList.remove("hidden");
+      setTimeout(() => document.getElementById("auth-passcode").focus(), 100);
+    }
+
+    // Admin Dashboard
+    function openAdminModal(initialTab = "brand") {
+      document.getElementById("cfg-brand-name").value = state.brandName;
+      document.getElementById("cfg-full-name").value = state.fullName;
+      document.getElementById("cfg-role").value = state.role;
+      document.getElementById("cfg-availability").value = state.availabilityText;
+      document.getElementById("cfg-available-toggle").checked = !!state.isAvailable;
+      document.getElementById("cfg-hero-desc").value = state.heroDescription;
+      document.getElementById("cfg-about-desc").value = state.aboutDescription;
+      document.getElementById("cfg-whatsapp").value = state.whatsapp;
+      document.getElementById("cfg-email").value = state.email;
+      document.getElementById("cfg-instagram").value = state.instagram;
+      document.getElementById("cfg-gcal").value = state.googleCalendarUrl;
+      document.getElementById("cfg-endpoint").value = state.formEndpoint;
+
+      renderAdminServices();
+      renderAdminPortfolio();
+      renderAdminSubmissions();
+      switchAdminTab(initialTab);
+      document.getElementById("admin-modal").classList.remove("hidden");
+      refreshIcons();
+    }
+
+    function switchAdminTab(tab) {
+      document.querySelectorAll(".admin-panel").forEach(p => p.classList.add("hidden"));
+      document.getElementById(`tab-${tab}`).classList.remove("hidden");
+      document.querySelectorAll(".admin-tab").forEach(btn => {
+        const active = btn.dataset.tab === tab;
+        btn.className = active
+          ? "admin-tab px-4 py-2 rounded-full font-medium whitespace-nowrap bg-champagne-500/20 text-champagne-300 border border-champagne-500/35"
+          : "admin-tab px-4 py-2 rounded-full font-medium whitespace-nowrap text-white/65 hover:text-white border border-transparent";
+      });
+    }
+
+    function renderAdminServices() {
+      const list = document.getElementById("admin-services-list");
+      list.innerHTML = state.services.map((s, idx) => `
+        <div class="p-4 rounded-2xl bg-obsidian-950/70 border border-white/10 space-y-2.5">
+          <div class="flex items-center gap-2">
+            <input type="text" data-svc-title="${idx}" value="${escapeHtml(s.title)}" class="flex-1 px-3 py-2 rounded-lg bg-obsidian-900 border border-white/10 text-xs text-white font-medium" placeholder="Service title" />
+            <button type="button" data-svc-del="${idx}" class="p-2 rounded-lg text-rose-400 hover:bg-rose-500/10" title="Remove">
+              <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+          <textarea data-svc-desc="${idx}" rows="2" class="w-full px-3 py-2 rounded-lg bg-obsidian-900 border border-white/10 text-xs text-white/80 resize-none" placeholder="Service description">${escapeHtml(s.description)}</textarea>
+        </div>
+      `).join("");
+      list.querySelectorAll("[data-svc-title]").forEach(el => {
+        el.addEventListener("input", () => { state.services[Number(el.dataset.svcTitle)].title = el.value; });
+      });
+      list.querySelectorAll("[data-svc-desc]").forEach(el => {
+        el.addEventListener("input", () => { state.services[Number(el.dataset.svcDesc)].description = el.value; });
+      });
+      list.querySelectorAll("[data-svc-del]").forEach(el => {
+        el.addEventListener("click", () => {
+          state.services.splice(Number(el.dataset.svcDel), 1);
+          renderAdminServices();
+          refreshIcons();
+        });
+      });
+    }
+
+    function renderAdminPortfolio() {
+      const list = document.getElementById("admin-portfolio-list");
+      list.innerHTML = state.portfolio.map(item => `
+        <div class="p-3 rounded-2xl bg-obsidian-950/70 border border-white/10 flex items-center gap-3">
+          ${item.thumbnail
+            ? `<img src="${escapeHtml(item.thumbnail)}" alt="${escapeHtml(item.title)}" class="w-16 h-12 rounded-lg object-cover shrink-0" />`
+            : `<div class="w-16 h-12 rounded-lg bg-obsidian-900 border border-white/10 flex items-center justify-center text-champagne-400 shrink-0"><i data-lucide="${escapeHtml(item.icon || 'film')}" class="w-5 h-5"></i></div>`
+          }
+          <div class="min-w-0 flex-1">
+            <p class="text-xs font-medium text-white truncate">${escapeHtml(item.title)}</p>
+            <p class="text-[11px] text-champagne-400">${escapeHtml(item.category)}</p>
+          </div>
+          <button type="button" data-adm-edit-vid="${escapeHtml(item.id)}" class="px-3 py-1.5 rounded-full outline-btn text-[11px]">Edit</button>
+        </div>
+      `).join("");
+      list.querySelectorAll("[data-adm-edit-vid]").forEach(btn => {
+        btn.addEventListener("click", () => openVideoEditor(btn.dataset.admEditVid));
+      });
+    }
+
+    function renderAdminSubmissions() {
+      const bList = document.getElementById("admin-bookings-list");
+      bList.innerHTML = submissions.bookings.length
+        ? submissions.bookings.map(b => `
+          <div class="p-3 rounded-xl bg-obsidian-950/70 border border-white/10 flex flex-wrap justify-between gap-2">
+            <div>
+              <p class="font-semibold text-white">${escapeHtml(b.name)} <span class="text-white/45 font-normal">(${escapeHtml(b.email)})</span></p>
+              <p class="text-white/60">${escapeHtml(b.date)} at ${escapeHtml(b.slot)} · ${escapeHtml(b.phone)}</p>
+              ${b.details ? `<p class="text-white/50 mt-1">${escapeHtml(b.details)}</p>` : ''}
+            </div>
+            <span class="text-emerald-400 text-[11px] font-medium">Confirmed</span>
+          </div>
+        `).join("")
+        : `<p class="text-white/45">No bookings submitted yet.</p>`;
+
+      const iList = document.getElementById("admin-inquiries-list");
+      iList.innerHTML = submissions.inquiries.length
+        ? submissions.inquiries.map(inq => `
+          <div class="p-3 rounded-xl bg-obsidian-950/70 border border-white/10 space-y-1">
+            <p class="font-semibold text-white">${escapeHtml(inq.name)} ${inq.brand ? `· <span class="text-champagne-400">${escapeHtml(inq.brand)}</span>` : ''}</p>
+            <p class="text-white/60">${escapeHtml(inq.email)} · ${escapeHtml(inq.service)}</p>
+            <p class="text-white/55">${escapeHtml(inq.description)}</p>
+          </div>
+        `).join("")
+        : `<p class="text-white/45">No inquiries submitted yet.</p>`;
+    }
+
+    // Video Editor Modal
+    function openVideoEditor(id = null) {
+      const isEdit = Boolean(id);
+      const item = isEdit ? state.portfolio.find(p => p.id === id) : null;
+      document.getElementById("ve-modal-title").textContent = isEdit ? "Edit Portfolio Video" : "Add / Replace Portfolio Video";
+      document.getElementById("ve-id").value = item ? item.id : "";
+      document.getElementById("ve-title").value = item ? item.title : "";
+      document.getElementById("ve-category").value = item ? item.category : "Product Commercials";
+      document.getElementById("ve-video-url").value = item ? item.videoUrl : "";
+      document.getElementById("ve-thumb-url").value = item ? item.thumbnail : "";
+      document.getElementById("ve-video-file").value = "";
+      document.getElementById("ve-thumb-file").value = "";
+      document.getElementById("ve-delete-btn").classList.toggle("hidden", !isEdit);
+      document.getElementById("video-editor-modal").classList.remove("hidden");
+    }
+
+    // Event Bindings
+    document.getElementById("mobile-menu-btn").addEventListener("click", () => {
+      document.getElementById("mobile-menu").classList.toggle("hidden");
+    });
+    document.querySelectorAll(".mobile-nav-link").forEach(a => {
+      a.addEventListener("click", () => document.getElementById("mobile-menu").classList.add("hidden"));
+    });
+
+    ["btn-admin-nav", "btn-admin-mobile", "btn-admin-footer"].forEach(id => {
+      document.getElementById(id).addEventListener("click", () => requireAuth(() => openAdminModal("brand")));
+    });
+    document.getElementById("btn-open-admin-panel").addEventListener("click", () => openAdminModal("brand"));
+    
+
+    document.getElementById("btn-logout-quick").addEventListener("click", logoutAdmin);
+    document.getElementById("btn-admin-logout").addEventListener("click", () => {
+      logoutAdmin();
+      document.getElementById("admin-modal").classList.add("hidden");
+    });
+    function logoutAdmin() {
+      isAuthenticated = false;
+      renderAll();
+      showToast("Admin mode locked.", "info");
+    }
+
+    document.getElementById("auth-close").addEventListener("click", () => document.getElementById("auth-modal").classList.add("hidden"));
+    document.getElementById("auth-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const input = document.getElementById("auth-passcode").value;
+      if (input === getPasscode()) {
+        isAuthenticated = true;
+        document.getElementById("auth-modal").classList.add("hidden");
+        renderAll();
+        showToast("Owner mode unlocked!", "success");
+        if (typeof pendingAuthCallback === "function") {
+          const cb = pendingAuthCallback;
+          pendingAuthCallback = null;
+          cb();
+        }
+      } else {
+        const err = document.getElementById("auth-error");
+        err.textContent = "Incorrect passcode. Please try again.";
+        err.classList.remove("hidden");
+      }
+    });
+
+    document.getElementById("vm-close").addEventListener("click", closeVideoModal);
+    document.getElementById("vm-talk-btn").addEventListener("click", closeVideoModal);
+    document.getElementById("vm-edit-btn").addEventListener("click", () => {
+      const id = currentVideoIdInModal;
+      closeVideoModal();
+      openVideoEditor(id);
+    });
+    document.getElementById("video-modal").addEventListener("click", (e) => {
+      if (e.target.id === "video-modal") closeVideoModal();
+    });
+
+    document.getElementById("ve-close").addEventListener("click", () => document.getElementById("video-editor-modal").classList.add("hidden"));
+    document.getElementById("ve-cancel-btn").addEventListener("click", () => document.getElementById("video-editor-modal").classList.add("hidden"));
+
+    document.getElementById("ve-delete-btn").addEventListener("click", () => {
+      const id = document.getElementById("ve-id").value;
+      if (!id) return;
+      state.portfolio = state.portfolio.filter(p => p.id !== id);
+      saveState();
+      document.getElementById("video-editor-modal").classList.add("hidden");
+      renderAll();
+      if (!document.getElementById("admin-modal").classList.contains("hidden")) renderAdminPortfolio();
+      showToast("Portfolio item removed.", "success");
+    });
+
+    document.getElementById("video-editor-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const id = document.getElementById("ve-id").value || `vid-${Date.now()}`;
+      const title = document.getElementById("ve-title").value.trim();
+      const category = document.getElementById("ve-category").value;
+      const videoUrl = document.getElementById("ve-video-url").value.trim();
+      let thumbnail = document.getElementById("ve-thumb-url").value.trim();
+
+      const thumbFile = document.getElementById("ve-thumb-file").files[0];
+      if (thumbFile) {
+        thumbnail = await fileToDataUrl(thumbFile);
+      }
+      const videoFile = document.getElementById("ve-video-file").files[0];
+      if (videoFile) {
+        objectUrlCache[id] = URL.createObjectURL(videoFile);
+      }
+
+      const idx = state.portfolio.findIndex(p => p.id === id);
+      const record = { id, title, category, videoUrl, thumbnail };
+      if (idx >= 0) state.portfolio[idx] = record;
+      else state.portfolio.unshift(record);
+
+      saveState();
+      document.getElementById("video-editor-modal").classList.add("hidden");
+      renderAll();
+      if (!document.getElementById("admin-modal").classList.contains("hidden")) renderAdminPortfolio();
+      showToast("Portfolio video saved!", "success");
+    });
+
+    function fileToDataUrl(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    // Admin Modal Controls
+    document.getElementById("admin-close").addEventListener("click", () => document.getElementById("admin-modal").classList.add("hidden"));
+    document.getElementById("admin-cancel").addEventListener("click", () => document.getElementById("admin-modal").classList.add("hidden"));
+    document.querySelectorAll(".admin-tab").forEach(btn => {
+      btn.addEventListener("click", () => switchAdminTab(btn.dataset.tab));
+    });
+
+    document.getElementById("btn-add-service").addEventListener("click", () => {
+      state.services.push({ id: `svc-${Date.now()}`, title: "New Video Service", description: "Describe what you deliver.", icon: "sparkles" });
+      renderAdminServices();
+      refreshIcons();
+    });
+    document.getElementById("btn-admin-add-video").addEventListener("click", () => openVideoEditor(null));
+
+    document.getElementById("cfg-photo-file").addEventListener("change", async (e) => {
+      const f = e.target.files[0];
+      if (!f) return;
+      state.profilePhoto = await fileToDataUrl(f);
+      showToast("Profile photo updated — click Apply Changes.", "info");
+    });
+
+    document.getElementById("admin-apply").addEventListener("click", () => {
+      state.brandName = document.getElementById("cfg-brand-name").value.trim() || state.brandName;
+      state.fullName = document.getElementById("cfg-full-name").value.trim() || state.fullName;
+      state.role = document.getElementById("cfg-role").value.trim() || state.role;
+      state.availabilityText = document.getElementById("cfg-availability").value.trim() || state.availabilityText;
+      state.isAvailable = document.getElementById("cfg-available-toggle").checked;
+      state.heroDescription = document.getElementById("cfg-hero-desc").value.trim();
+      state.aboutDescription = document.getElementById("cfg-about-desc").value.trim();
+      state.whatsapp = document.getElementById("cfg-whatsapp").value.trim();
+      state.email = document.getElementById("cfg-email").value.trim();
+      state.instagram = document.getElementById("cfg-instagram").value.trim();
+      state.googleCalendarUrl = document.getElementById("cfg-gcal").value.trim();
+      state.formEndpoint = document.getElementById("cfg-endpoint").value.trim();
+      saveState();
+      renderAll();
+      document.getElementById("admin-modal").classList.add("hidden");
+      showToast("Website configuration saved!", "success");
+    });
+
+    document.getElementById("btn-copy-config").addEventListener("click", () => {
+      const json = `const SITE_CONFIG = ${JSON.stringify(state, null, 2)};`;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(json).then(() => showToast("SITE_CONFIG copied to clipboard!", "success")).catch(() => fallbackCopy(json));
+      } else fallbackCopy(json);
+    });
+    function fallbackCopy(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); showToast("SITE_CONFIG copied!", "success"); } catch (e) {}
+      ta.remove();
+    }
+
+    document.getElementById("btn-save-passcode").addEventListener("click", () => {
+      const np = document.getElementById("cfg-new-passcode").value.trim();
+      if (np.length < 4) {
+        showToast("Passcode must be at least 4 characters.", "error");
+        return;
+      }
+      safeSetStorage(PASSCODE_KEY, np);
+      document.getElementById("cfg-new-passcode").value = "";
+      showToast("Admin passcode updated!", "success");
+    });
+
+    document.getElementById("btn-reset-defaults").addEventListener("click", () => {
+      state = structuredClone(DEFAULT_CONFIG);
+      saveState();
+      renderAll();
+      openAdminModal("brand");
+      showToast("Restored default template configuration.", "info");
+    });
+
+    // Calendar Navigation
+    document.getElementById("cal-prev").addEventListener("click", () => {
+      calMonth--;
+      if (calMonth < 0) { calMonth = 11; calYear--; }
+      renderCalendar();
+    });
+    document.getElementById("cal-next").addEventListener("click", () => {
+      calMonth++;
+      if (calMonth > 11) { calMonth = 0; calYear++; }
+      renderCalendar();
+    });
+
+    // Booking Form Submit
+    document.getElementById("booking-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (!selectedDate || !selectedSlot) {
+        showToast("Please select a date and time slot.", "error");
+        return;
+      }
+      const dateStr = selectedDate.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
+      const rec = {
+        id: `bk-${Date.now()}`,
+        name: document.getElementById("book-name").value.trim(),
+        email: document.getElementById("book-email").value.trim(),
+        phone: document.getElementById("book-phone").value.trim(),
+        details: document.getElementById("book-details").value.trim(),
+        date: dateStr,
+        slot: selectedSlot
+      };
+      submissions.bookings.unshift(rec);
+      saveSubmissions();
+
+      document.getElementById("booking-form").classList.add("hidden");
+      document.getElementById("booking-confirmation").classList.remove("hidden");
+      document.getElementById("booking-conf-summary").textContent =
+        `Thank you, ${rec.name}! Your 30-minute discovery call with ${state.fullName} is reserved for ${dateStr} at ${selectedSlot}. A confirmation summary has been queued for ${rec.email}.`;
+
+      const meetBtn = document.getElementById("booking-meet-link");
+      if (state.googleCalendarUrl) {
+        meetBtn.href = state.googleCalendarUrl;
+        meetBtn.textContent = "Open Google Calendar Booking";
+      } else {
+        const code = `${Math.random().toString(36).slice(2,5)}-${Math.random().toString(36).slice(2,6)}-${Math.random().toString(36).slice(2,5)}`;
+        meetBtn.href = `https://meet.google.com/new`;
+        meetBtn.innerHTML = `<i data-lucide="video" class="w-3.5 h-3.5"></i> Google Meet (${code})`;
+      }
+      refreshIcons();
+      showToast("Appointment confirmed!", "success");
+    });
+
+    document.getElementById("booking-new-btn").addEventListener("click", () => {
+      document.getElementById("booking-form").reset();
+      document.getElementById("booking-form").classList.remove("hidden");
+      document.getElementById("booking-confirmation").classList.add("hidden");
+    });
+
+    // Contact Form Submit
+    document.getElementById("contact-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const inq = {
+        id: `inq-${Date.now()}`,
+        name: document.getElementById("inq-name").value.trim(),
+        email: document.getElementById("inq-email").value.trim(),
+        brand: document.getElementById("inq-brand").value.trim(),
+        service: document.getElementById("inq-service").value,
+        description: document.getElementById("inq-desc").value.trim()
+      };
+      submissions.inquiries.unshift(inq);
+      saveSubmissions();
+
+      if (state.formEndpoint && state.formEndpoint.startsWith("https://")) {
+        try {
+          await fetch(state.formEndpoint, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "Accept": "application/json" },
+            body: JSON.stringify(inq)
+          });
+        } catch (err) {
+          // Graceful fallback to local saved state
+        }
+      }
+
+      document.getElementById("contact-form").reset();
+      showToast(`Inquiry sent! ${state.fullName} will get back to you soon.`, "success");
+    });
+
+    // Scroll Reveal Observer
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+
+    // Initial render
+    renderAll();
+  </script>
+</body>
+</html>
